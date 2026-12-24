@@ -15,12 +15,5 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Install the manifest with Scoop and use it
+      - run: ./test.ps1
         shell: pwsh
-        run: |
-          iex "& {$(irm get.scoop.sh)} -RunAsAdmin"
-          $env:PATH = "$env:USERPROFILE\scoop\shims;$env:PATH"
-          scoop install (Join-Path $PWD "bucket/titrate.json")
-          titrate --version
-          $first = (titrate route "write a rubric for my essay task" | Select-Object -First 1)
-          if ($first -notmatch "creating-assessment-rubrics") { throw "unexpected route: $first" }
