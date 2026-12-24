@@ -20,7 +20,7 @@ jobs:
         run: |
           iex "& {$(irm get.scoop.sh)} -RunAsAdmin"
           $env:PATH = "$env:USERPROFILE\scoop\shims;$env:PATH"
-          scoop install ./bucket/titrate.json
+          scoop install (Join-Path $PWD "bucket/titrate.json")
           titrate --version
           $first = (titrate route "write a rubric for my essay task" | Select-Object -First 1)
           if ($first -notmatch "creating-assessment-rubrics") { throw "unexpected route: $first" }
