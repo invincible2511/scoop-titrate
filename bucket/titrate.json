@@ -7,7 +7,7 @@
     "url": "https://files.pythonhosted.org/packages/77/45/2158ae7bd21a28f1d5a784ecce43ca41e0eb2edc4c10068c745d08faecaf/titrate_ai-0.5.0-py3-none-any.whl#/titrate_ai.whl",
     "hash": "8daa65dbda73bc194c51beac6da533dc98ecdad64ac4f0087e5ef8fbecf8cbc8",
     "installer": {
-        "script": "Set-Content -Path \"$dir\titrate.cmd\" -Value \"@uvx --from titrate-ai[mcp]==$version titrate %*\" -Encoding ascii"
+        "script": "Set-Content -Path \"$dir/titrate.cmd\" -Value \"@uvx --from titrate-ai[mcp]==$version titrate %*\" -Encoding ascii"
     },
     "bin": "titrate.cmd",
     "checkver": {
