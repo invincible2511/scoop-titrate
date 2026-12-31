@@ -1,11 +1,11 @@
 {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "description": "Tested AI skills that load only when a task needs them. Runs titrate-ai through uv.",
     "homepage": "https://invincible2511.github.io/titrate/",
     "license": "MIT",
     "depends": "main/uv",
-    "url": "https://files.pythonhosted.org/packages/02/a8/aaf1e384e06a5986845f225cd15f7b86ea8d2f4a7ae3a17a90e626291ad9/titrate_ai-0.11.0-py3-none-any.whl#/titrate_ai.whl",
-    "hash": "9e77015b2298bceebd114d1a56c5ee60e3554b086ea4eac269212c48b7eb9d35",
+    "url": "https://files.pythonhosted.org/packages/a0/ae/6119aaa33ccc198336eebda8f717aaa3ba3e8d6f333ee2f2304325fd5410/titrate_ai-0.12.0-py3-none-any.whl#/titrate_ai.whl",
+    "hash": "dc44ab6250c43b278c91cf2f73705b379b5f484c99342df94a30a02c9d56d041",
     "installer": {
         "script": "Set-Content -Path \"$dir/titrate.cmd\" -Value \"@uvx --from titrate-ai[mcp]==$version titrate %*\" -Encoding ascii"
     },
